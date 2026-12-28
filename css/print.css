@@ -1,0 +1,224 @@
+/* ==========================================================================
+   BrewPass — Clean @media print Fallback Sheet Rules
+   Hides all app UI and renders exact N-up voucher pages with dashed cut lines
+   ========================================================================== */
+
+@media print {
+  @page {
+    margin: 10mm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #FFFFFF !important;
+    background-image: none !important;
+  }
+
+  .skip-link,
+  .site-header,
+  .workspace,
+  .site-footer,
+  .bp-tooltip,
+  .bp-toast {
+    display: none !important;
+  }
+
+  .print-sheet-mount {
+    display: block !important;
+    width: 100%;
+  }
+
+  .print-page {
+    width: 100%;
+    height: 277mm;
+    display: grid;
+    page-break-after: always;
+    break-after: page;
+  }
+
+  .print-page.paper-letter {
+    height: 259mm;
+  }
+
+  .print-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  .print-page.grid-2x4 {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+  }
+
+  .print-page.grid-3x8 {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(8, 1fr);
+  }
+
+  .print-card-cell {
+    display: flex;
+    padding: 3.5mm;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .print-page.has-cutlines {
+    border-top: 0.1mm dashed #DAD4CC;
+    border-left: 0.1mm dashed #DAD4CC;
+  }
+
+  .print-page.has-cutlines .print-card-cell {
+    border-right: 0.1mm dashed #DAD4CC;
+    border-bottom: 0.1mm dashed #DAD4CC;
+  }
+
+  .print-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border: 0.35mm solid currentColor;
+    border-color: var(--p-border);
+    padding: 4mm;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 1.5mm;
+    overflow: hidden;
+  }
+
+  .print-card-logo {
+    position: absolute;
+    top: 7%;
+    left: 5%;
+    width: 14%;
+    height: 21%;
+    object-fit: contain;
+    object-position: left top;
+    z-index: 2;
+  }
+
+  .print-card-pattern {
+    position: absolute;
+    top: 2%;
+    right: 1.5%;
+    bottom: 2%;
+    width: 17%;
+    z-index: 1;
+  }
+
+  .print-card-pattern svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .print-card-kicker,
+  .print-card-title,
+  .print-card-validity,
+  .print-card-offer,
+  .print-card-footer {
+    position: relative;
+    z-index: 2;
+  }
+
+  .print-page.grid-3x8 .print-card-cell {
+    padding: 1.8mm;
+  }
+
+  .print-page.grid-3x8 .print-card-inner {
+    padding: 2mm;
+    gap: 0.8mm;
+  }
+
+  .print-card-kicker {
+    margin: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 9pt;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+  }
+
+  .print-card-title {
+    margin: 0;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 20pt;
+    font-weight: 800;
+    line-height: 1.04;
+    text-transform: uppercase;
+  }
+
+  .print-card-validity {
+    margin: 0;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 6.5pt;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .print-card-offer {
+    display: inline-block;
+    margin-top: 1.5mm;
+    padding: 1.8mm 5mm;
+    border-radius: 0.6mm;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 8.5pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .print-card-footer {
+    margin-top: auto;
+    padding-top: 1.5mm;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3mm;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 6pt;
+    font-weight: 600;
+    letter-spacing: 0.13em;
+    text-transform: uppercase;
+  }
+
+  .print-card-serial {
+    font-weight: 700;
+  }
+
+  /* Compact 24-up scaling */
+  .print-page.grid-3x8 .print-card-kicker {
+    font-size: 6pt;
+    letter-spacing: 0.14em;
+  }
+
+  .print-page.grid-3x8 .print-card-title {
+    font-size: 11.5pt;
+  }
+
+  .print-page.grid-3x8 .print-card-validity {
+    font-size: 4.8pt;
+    letter-spacing: 0.08em;
+  }
+
+  .print-page.grid-3x8 .print-card-offer {
+    margin-top: 0.8mm;
+    padding: 0.9mm 2.8mm;
+    font-size: 5.5pt;
+  }
+
+  .print-page.grid-3x8 .print-card-footer {
+    padding-top: 0.6mm;
+    font-size: 4.8pt;
+    gap: 1.5mm;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "BrewPass — Cafe Token & Coffee Voucher Generator",
+  "short_name": "BrewPass",
+  "description": "Create editorial digital coffee vouchers for WhatsApp and print-ready A4 or US Letter cafe drink token sheets with sequential serial numbers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FAF6F1",
+  "theme_color": "#231710",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23231710'/%3E%3Crect x='44' y='44' width='424' height='424' rx='76' fill='none' stroke='%23C88A4B' stroke-width='12' stroke-opacity='0.55'/%3E%3Cpath d='M156 212h160v84c0 44.2-35.8 80-80 80s-80-35.8-80-80v-84z' fill='%23FAF6F1'/%3E%3Cpath d='M316 228h28c26.5 0 48 21.5 48 48s-21.5 48-48 48h-28' fill='none' stroke='%23FAF6F1' stroke-width='26' stroke-linecap='round'/%3E%3Crect x='136' y='386' width='200' height='22' rx='11' fill='%23C88A4B'/%3E%3Cpath d='M198 164c0-18 14-26 14-44M246 164c0-18 14-26 14-44M294 164c0-18 14-26 14-44' fill='none' stroke='%23C88A4B' stroke-width='14' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

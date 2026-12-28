@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrewPass — Free Cafe Voucher &amp; Coffee Token Generator (WhatsApp PNG &amp; Printable A4 PDF)</title>
+  <meta name="description" content="Create minimalist editorial coffee vouchers and cafe drink tokens in seconds. Share high-res PNG vouchers via WhatsApp or download print-ready A4 and US Letter PDF sheets with sequential serial numbers and cut lines.">
+  <meta name="keywords" content="free cafe voucher generator, coffee token maker printable A4, digital coffee coupon generator, coffee shop gift voucher template, printable drink tokens US Letter, cafe discount card maker">
+  <meta name="theme-color" content="#231710">
+  <link rel="canonical" href="https://brewpass.app/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BrewPass">
+  <meta property="og:title" content="BrewPass — Cafe Token &amp; Coffee Voucher Generator">
+  <meta property="og:description" content="Design editorial coffee vouchers and drink tokens in seconds. Export retina WhatsApp PNGs and printable A4 / US Letter sheets with sequential serial codes.">
+  <meta property="og:url" content="https://brewpass.app/">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BrewPass — Free Cafe Voucher &amp; Coffee Token Generator">
+  <meta name="twitter:description" content="Zero-bloat coffee voucher maker for independent cafes. Share crisp PNG vouchers on WhatsApp or print A4/Letter sheets with cut lines.">
+
+  <!-- PWA & Favicon -->
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23231710'/%3E%3Crect x='6' y='6' width='52' height='52' rx='11' fill='none' stroke='%23C88A4B' stroke-width='2' stroke-opacity='0.6'/%3E%3Cpath d='M19 26h20v11a10 10 0 0 1-20 0V26z' fill='%23FAF6F1'/%3E%3Cpath d='M39 28h4a6 6 0 0 1 0 12h-4' fill='none' stroke='%23FAF6F1' stroke-width='3.5' stroke-linecap='round'/%3E%3Crect x='17' y='48' width='26' height='3.5' rx='1.75' fill='%23C88A4B'/%3E%3C/svg%3E">
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+  <!-- Structured Data (AI Search & SEO Discovery) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://brewpass.app/#app",
+        "name": "BrewPass — Cafe Token & Coffee Voucher Generator",
+        "url": "https://brewpass.app/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires HTML5 Canvas and JavaScript",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "A fast, privacy-first coffee voucher and drink token generator for independent cafes, specialty coffee bars, bakery-bistros, and coffee carts. Exports high-resolution WhatsApp PNGs and multi-page A4 or US Letter print PDFs with sequential serial numbers and dashed cut lines.",
+        "featureList": [
+          "5-input minimal cafe voucher editor with live editorial preview",
+          "4 specialty cafe themes including Counter Drink Token",
+          "High-resolution PNG export and native WhatsApp sharing",
+          "Vector A4 and US Letter N-up PDF sheets (8-up 2x4 and 24-up 3x8)",
+          "Auto-incrementing anti-fraud serial codes and scissor cut lines",
+          "Offline PWA support with 100% local browser persistence"
+        ]
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://brewpass.app/#howto",
+        "name": "How to Create & Print Cafe Coffee Vouchers in 3 Steps",
+        "description": "Design branded digital coffee vouchers or printable drink token sheets for your cafe in under 60 seconds.",
+        "totalTime": "PT1M",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Enter your 5 cafe voucher details",
+            "text": "Pick a quick preset or type your cafe label, main voucher title, offer badge text, valid-until date, and website or Instagram handle."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Choose theme, serial code, and print layout",
+            "text": "Open the Style, Serial # & Print Grid drawer to switch between Editorial Classic, Dark Roast Espresso, Warm Kraft & Matcha, or Counter Drink Token, customize your serial prefix, and select A4 or US Letter."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Share on WhatsApp or download your print PDF",
+            "text": "Tap Share Digital Voucher to send a crisp PNG directly via WhatsApp or save it for Instagram Stories, or tap Download Print PDF to export a numbered multi-page sheet with dashed cut lines."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://brewpass.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is BrewPass really free with no watermarks or sign-up?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. BrewPass runs entirely in your browser with no account required, no hidden watermarks, and unlimited digital PNG and printable PDF exports."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do sequential anti-fraud serial numbers work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Each voucher receives a unique code such as #CAF-001. When auto-increment is enabled, BrewPass advances your counter automatically after every digital share or print batch so you never issue duplicate voucher numbers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which paper sizes and cardstock weights work best for printing cafe tokens?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BrewPass generates exact vector PDFs for both A4 (210 x 297 mm) and US Letter (8.5 x 11 in) in 8-up voucher sheets or 24-up compact drink tokens. For a tactile specialty cafe feel, print at 100% scale on 250–300 gsm uncoated matte or kraft cardstock."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does BrewPass store my cafe brand info on a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Your cafe name, website, theme choice, and last serial number stay strictly on your own device in browser localStorage and can be backed up or reset anytime."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- jsPDF UMD CDN (Zero Build Tools) -->
+  <script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+  <!-- Vercel Web Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
+  <!-- Modular ES6+ Application Scripts (works on both file:// and HTTP/HTTPS) -->
+  <script defer src="js/presets/cafe.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/renderer-canvas.js"></script>
+  <script defer src="js/renderer-pdf.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to Voucher Studio</a>
+
+  <!-- Top Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="BrewPass Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" y1="2" x2="6" y2="4"/>
+            <line x1="10" y1="2" x2="10" y2="4"/>
+            <line x1="14" y1="2" x2="14" y2="4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">BrewPass</span>
+          <span class="brand-tagline">Cafe Token &amp; Coffee Voucher Studio</span>
+        </span>
+      </a>
+
+      <div class="header-meta">
+        <span class="status-pill" data-tooltip="Works right in your browser—even offline. Nothing is uploaded.">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Offline-Ready</span>
+        </span>
+        <a href="#cafe-guide" class="header-guide-link">Cafe Guide</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Workspace -->
+  <main id="workspace" class="workspace container">
+    <!-- Templates Toolbar -->
+    <section class="workspace-intro" aria-label="Voucher Templates">
+      <h1 class="sr-only">BrewPass — Cafe Token &amp; Coffee Voucher Generator</h1>
+
+      <div class="presets-bar" role="toolbar" aria-label="Ready-to-use voucher templates">
+        <span class="toolbar-label">
+          <span>Templates</span>
+          <button type="button" class="info-trigger" aria-label="About templates" data-tooltip="Pick a ready-made style. Your website and voucher numbers stay saved.">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+          </button>
+        </span>
+        <div id="quick-presets-container" class="presets-pills">
+          <!-- Populated dynamically from js/presets/cafe.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 2-Column Studio Grid -->
+    <div class="studio-grid">
+      <!-- LEFT / TOP: Live Interactive Preview + Dual Output Actions -->
+      <section class="preview-column" aria-label="Live Voucher Preview and Export">
+        <div class="preview-stage-card">
+          <div class="stage-topbar">
+            <div class="stage-mode-group" role="tablist" aria-label="Preview view mode">
+              <button type="button" class="mode-pill is-active" id="mode-sheet-btn" role="tab" aria-selected="true" data-preview-mode="sheet" data-tooltip="See how your vouchers lay out on A4 or US Letter paper.">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+                <span>Print Sheet</span>
+              </button>
+              <button type="button" class="mode-pill" id="mode-digital-btn" role="tab" aria-selected="false" data-preview-mode="digital" data-tooltip="Preview the single card for WhatsApp, Instagram, or SMS.">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></svg>
+                <span>Digital Card</span>
+              </button>
+            </div>
+
+            <button type="button" id="btn-edit-template" class="edit-template-btn" data-tooltip="Jump to the editor to change text, colors, numbers, or paper size.">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 20h9"/>
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+              </svg>
+              <span>Edit Template</span>
+            </button>
+          </div>
+
+          <!-- Print Sheet Preview (Default First Preview) -->
+          <div id="sheet-preview-panel" class="sheet-preview-wrap">
+            <div id="mini-sheet-paper" class="mini-sheet-paper paper-a4">
+              <div id="mini-sheet-grid" class="mini-sheet-grid grid-3x8">
+                <!-- Dynamically rendered miniature cards -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Digital Single Card Preview -->
+          <div id="digital-preview-panel" class="preview-canvas-wrap" hidden>
+            <article id="voucher-card" class="voucher-card theme-editorial-classic" aria-label="Live Coffee Voucher Preview">
+              <div class="voucher-inner-frame">
+                <!-- Top-Left Cafe Logo Slot -->
+                <div class="voucher-logo-slot" id="preview-logo-slot">
+                  <button type="button" id="btn-card-logo-trigger" class="voucher-logo-placeholder" data-tooltip="Click to upload your cafe logo.">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                    <span>+ Logo</span>
+                  </button>
+                  <img id="preview-logo-img" class="voucher-logo-img" alt="Cafe logo" hidden data-tooltip="Click to change cafe logo.">
+                </div>
+
+                <!-- Right-Side Template Pattern -->
+                <div id="preview-pattern-slot" class="voucher-pattern-slot" aria-hidden="true"></div>
+
+                <p id="preview-kicker" class="voucher-kicker">COFFEE</p>
+                <h2 id="preview-title" class="voucher-title">VOUCHER</h2>
+                <p id="preview-validity" class="voucher-validity">VALID UNTIL MAY 19, 2027</p>
+                <div class="voucher-badge-wrap">
+                  <span id="preview-offer" class="voucher-offer-badge">DISCOUNT 35% OFF</span>
+                </div>
+                <footer class="voucher-footer">
+                  <span id="preview-website" class="voucher-website">WWW.YOURCAFESITE.COM</span>
+                  <span id="preview-serial" class="voucher-serial">#CAF-001</span>
+                </footer>
+              </div>
+            </article>
+          </div>
+
+          <!-- Live Spec Bar -->
+          <div class="stage-footer-meta">
+            <span id="preview-spec-summary" class="spec-summary">A4 · 24 per sheet · 1 page · #CAF-001–#CAF-024 · 1200 × 700 px PNG</span>
+          </div>
+        </div>
+
+        <!-- Fancy Cafe CTA Action Bar -->
+        <div class="cta-panel" aria-label="Export and Share Actions">
+          <div class="cta-primary-row">
+            <button type="button" id="btn-share-whatsapp" class="btn-cafe btn-espresso" data-tooltip="Creates a crisp PNG ready to share on WhatsApp or social apps.">
+              <span class="btn-icon-badge btn-icon-sage" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/>
+                </svg>
+              </span>
+              <span class="btn-label-stack">
+                <span class="btn-main-text">Share Digital Voucher</span>
+                <span class="btn-sub-text">WhatsApp &amp; Social · PNG</span>
+              </span>
+            </button>
+
+            <button type="button" id="btn-download-pdf" class="btn-cafe btn-latte" data-tooltip="Downloads a print-ready A4 or US Letter PDF with numbered cards and trim guides.">
+              <span class="btn-icon-badge btn-icon-gold" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                  <path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/>
+                  <rect x="6" y="14" width="12" height="8" rx="1"/>
+                </svg>
+              </span>
+              <span class="btn-label-stack">
+                <span class="btn-main-text">Download Print PDF</span>
+                <span id="pdf-btn-subtext" class="btn-sub-text">A4 · 1 page (24 vouchers)</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="cta-secondary-row">
+            <button type="button" id="btn-save-png" class="btn-cafe-secondary" data-tooltip="Download a crisp PNG for Instagram Stories, WhatsApp, or SMS.">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span>Save PNG Image</span>
+            </button>
+
+            <button type="button" id="btn-quick-print" class="btn-cafe-secondary" data-tooltip="Send your voucher sheet straight to your printer.">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"/>
+                <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+                <rect width="12" height="8" x="6" y="14"/>
+              </svg>
+              <span>Print Directly</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- RIGHT / BOTTOM: Minimal 5-Input Editor + Collapsible Settings Drawer -->
+      <section class="editor-column" aria-label="Voucher Details Editor">
+        <div id="voucher-editor-card" class="editor-card">
+          <div class="editor-card-header">
+            <h2>Voucher Details</h2>
+            <span class="editor-badge">Customize</span>
+          </div>
+
+          <form id="voucher-form" class="minimal-form" novalidate>
+            <!-- 0. Cafe Logo Upload -->
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="input-logo-upload" class="field-label">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" ry="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                  <span>Cafe Logo</span>
+                </label>
+                <span class="optional-tag">Optional</span>
+              </div>
+
+              <div class="logo-uploader-bar">
+                <input id="input-logo-upload" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden>
+                <button type="button" id="btn-upload-logo" class="logo-upload-btn" data-tooltip="Upload a PNG, JPG, or SVG logo for the top-left corner of your vouchers.">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  <span>Upload Cafe Logo</span>
+                </button>
+
+                <div id="logo-active-chip" class="logo-active-chip" hidden>
+                  <div class="logo-thumb-wrap">
+                    <img id="editor-logo-thumb" class="editor-logo-thumb" alt="Uploaded cafe logo">
+                    <span class="logo-ready-text">Logo added</span>
+                  </div>
+                  <div class="logo-chip-actions">
+                    <button type="button" id="btn-change-logo" class="mini-pill">Change</button>
+                    <button type="button" id="btn-remove-logo" class="mini-pill mini-pill-danger" data-tooltip="Remove logo from vouchers.">Remove</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- 1. Cafe Name -->
+            <div class="field-group">
+              <label for="input-kicker" class="field-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/></svg>
+                <span>Cafe Name</span>
+              </label>
+              <input id="input-kicker" name="kicker" type="text" class="cafe-input" maxlength="40" value="COFFEE" placeholder="COFFEE or ROAST &amp; CO." autocomplete="organization">
+            </div>
+
+            <!-- 2. Title -->
+            <div class="field-group">
+              <label for="input-title" class="field-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                <span>Title</span>
+              </label>
+              <input id="input-title" name="title" type="text" class="cafe-input" maxlength="32" value="VOUCHER" placeholder="VOUCHER, FREE LATTE, DRINK TOKEN">
+            </div>
+
+            <!-- 3. Offer -->
+            <div class="field-group">
+              <label for="input-offer" class="field-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+                <span>Offer</span>
+              </label>
+              <input id="input-offer" name="offer" type="text" class="cafe-input" maxlength="44" value="DISCOUNT 35% OFF" placeholder="DISCOUNT 35% OFF, BUY 1 GET 1, 1 FREE ESPRESSO">
+            </div>
+
+            <!-- 4. Valid Until -->
+            <div class="field-group">
+              <div class="field-label-row">
+                <label for="input-date" class="field-label">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  <span>Valid Until</span>
+                </label>
+                <div class="date-quick-pills" role="group" aria-label="Quick expiry shortcuts">
+                  <button type="button" class="mini-pill" data-date-shortcut="7" data-tooltip="Valid for 7 days from today.">+7 Days</button>
+                  <button type="button" class="mini-pill" data-date-shortcut="30" data-tooltip="Valid for 30 days from today.">+30 Days</button>
+                  <button type="button" class="mini-pill" data-date-shortcut="none" id="btn-no-expiry" data-tooltip="Hide the expiry date on your vouchers.">No Expiry</button>
+                </div>
+              </div>
+              <input id="input-date" name="validDate" type="date" class="cafe-input" value="2027-05-19">
+            </div>
+
+            <!-- 5. Website or Instagram -->
+            <div class="field-group">
+              <label for="input-website" class="field-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                <span>Website or Instagram</span>
+              </label>
+              <input id="input-website" name="website" type="text" class="cafe-input" maxlength="52" value="WWW.YOURCAFESITE.COM" placeholder="WWW.YOURCAFESITE.COM or @YOURCAFE" autocomplete="url">
+            </div>
+          </form>
+
+          <!-- Collapsible Design, Numbering & Print Drawer -->
+          <details id="settings-drawer" class="settings-drawer">
+            <summary class="drawer-summary">
+              <span class="drawer-summary-left">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><line x1="21" y1="4" x2="14" y2="4"/><line x1="10" y1="4" x2="3" y2="4"/><line x1="21" y1="12" x2="12" y2="12"/><line x1="8" y1="12" x2="3" y2="12"/><line x1="21" y1="20" x2="16" y2="20"/><line x1="12" y1="20" x2="3" y2="20"/><circle cx="12" cy="4" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="14" cy="20" r="2"/></svg>
+                <span>Design, Numbering &amp; Print</span>
+              </span>
+              <span class="drawer-summary-right">
+                <span id="drawer-summary-hint" class="drawer-hint">Editorial Classic · A4</span>
+                <svg class="icon drawer-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </summary>
+
+            <div class="drawer-body">
+              <!-- Section 1: Card Style & Brand Colors -->
+              <div class="drawer-section">
+                <div class="drawer-section-head">
+                  <h3>Card Style</h3>
+                  <button type="button" class="info-trigger" aria-label="About card styles" data-tooltip="Pick a ready-made palette or customize your own cafe brand colors below.">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                  </button>
+                </div>
+                <div id="theme-grid" class="theme-grid" role="radiogroup" aria-label="Card styles">
+                  <!-- Populated dynamically from js/presets/cafe.js -->
+                </div>
+
+                <!-- Custom Brand Color Inputs -->
+                <div id="brand-colors-panel" class="brand-colors-panel">
+                  <div class="compact-label-row">
+                    <span class="compact-label">Your Brand Colors</span>
+                    <button type="button" id="btn-reset-colors" class="brand-colors-reset" data-tooltip="Restore default custom brand colors.">Reset colors</button>
+                  </div>
+                  <div class="brand-colors-grid">
+                    <div class="color-field">
+                      <label for="color-custom-bg" class="color-field-label">Card</label>
+                      <div class="color-input-pill">
+                        <input type="color" id="color-custom-bg" class="color-swatch-input" value="#FDF9F3" aria-label="Card background color">
+                        <input type="text" id="hex-custom-bg" class="color-hex-input" value="#FDF9F3" maxlength="7" spellcheck="false" aria-label="Card background hex code">
+                      </div>
+                    </div>
+
+                    <div class="color-field">
+                      <label for="color-custom-badge" class="color-field-label">Accent</label>
+                      <div class="color-input-pill">
+                        <input type="color" id="color-custom-badge" class="color-swatch-input" value="#8B3E22" aria-label="Offer badge and pattern color">
+                        <input type="text" id="hex-custom-badge" class="color-hex-input" value="#8B3E22" maxlength="7" spellcheck="false" aria-label="Offer badge hex code">
+                      </div>
+                    </div>
+
+                    <div class="color-field">
+                      <label for="color-custom-text" class="color-field-label">Text</label>
+                      <div class="color-input-pill">
+                        <input type="color" id="color-custom-text" class="color-swatch-input" value="#1F140E" aria-label="Primary text color">
+                        <input type="text" id="hex-custom-text" class="color-hex-input" value="#1F140E" maxlength="7" spellcheck="false" aria-label="Primary text hex code">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="toggle-row toggle-row-spaced">
+                  <label class="switch-label" for="toggle-show-pattern" data-tooltip="Displays a subtle coffee or botanical motif on the right side matching your chosen template.">
+                    <span>Right-side decorative pattern</span>
+                    <input type="checkbox" id="toggle-show-pattern" class="cafe-switch" checked>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Section 2: Voucher Numbering -->
+              <div class="drawer-section">
+                <div class="drawer-section-head">
+                  <h3>Voucher Numbering</h3>
+                  <button type="button" class="info-trigger" aria-label="About voucher numbering" data-tooltip="Add a unique code like #CAF-001 to each voucher to track redemptions easily.">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                  </button>
+                </div>
+
+                <div class="toggle-row">
+                  <label class="switch-label" for="toggle-show-serial">
+                    <span>Show voucher number</span>
+                    <input type="checkbox" id="toggle-show-serial" class="cafe-switch" checked>
+                  </label>
+                </div>
+
+                <div id="serial-controls-wrap" class="serial-controls-grid">
+                  <div class="field-group-compact">
+                    <label for="input-serial-prefix" class="compact-label">Prefix</label>
+                    <input id="input-serial-prefix" type="text" class="cafe-input cafe-input-sm" maxlength="10" value="CAF-" placeholder="CAF-">
+                  </div>
+                  <div class="field-group-compact">
+                    <label for="input-serial-number" class="compact-label">Start From</label>
+                    <input id="input-serial-number" type="number" min="1" max="999999" class="cafe-input cafe-input-sm" value="1">
+                  </div>
+                </div>
+
+                <div class="toggle-row toggle-row-spaced" id="auto-increment-row">
+                  <label class="checkbox-label" for="toggle-auto-increment" data-tooltip="Moves to the next unused number after each share or download.">
+                    <input type="checkbox" id="toggle-auto-increment" class="cafe-checkbox" checked>
+                    <span>Auto-advance number after export</span>
+                  </label>
+                </div>
+              </div>
+
+              <!-- Section 3: Print Layout -->
+              <div class="drawer-section">
+                <div class="drawer-section-head">
+                  <h3>Print Layout</h3>
+                  <button type="button" class="info-trigger" aria-label="About print layout" data-tooltip="Pick A4 or US Letter, cards per sheet, and quantity. Print at 100% scale.">
+                    <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                  </button>
+                </div>
+
+                <div class="print-control-block">
+                  <span class="compact-label">Paper Size</span>
+                  <div class="segmented-pills" role="radiogroup" aria-label="Paper size">
+                    <button type="button" class="seg-pill is-active" data-paper-size="a4" data-tooltip="Standard international A4 paper.">A4 (210 × 297 mm)</button>
+                    <button type="button" class="seg-pill" data-paper-size="letter" data-tooltip="Standard US Letter paper.">US Letter (8.5 × 11 in)</button>
+                  </div>
+                </div>
+
+                <div class="print-control-block">
+                  <span class="compact-label">Cards Per Sheet</span>
+                  <div id="grid-preset-pills" class="segmented-pills" role="radiogroup" aria-label="Cards per sheet">
+                    <!-- Populated dynamically from js/presets/cafe.js -->
+                  </div>
+                </div>
+
+                <div class="print-control-block">
+                  <div class="compact-label-row">
+                    <span class="compact-label">Pages</span>
+                    <span id="pages-total-hint" class="pages-total-hint">24 vouchers total</span>
+                  </div>
+                  <div id="count-pills" class="count-pills" role="radiogroup" aria-label="Number of pages">
+                    <!-- 1, 2, 3, 5 -->
+                  </div>
+                </div>
+
+                <div class="toggle-row toggle-row-spaced">
+                  <label class="switch-label" for="toggle-cut-lines" data-tooltip="Adds light trim guides between cards for clean cutting.">
+                    <span>Hairline cut guides &amp; crop marks</span>
+                    <input type="checkbox" id="toggle-cut-lines" class="cafe-switch" checked>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+    </div>
+
+    <!-- AdSense Slot 1 (Hidden until activated) -->
+    <aside class="ad-slot" aria-label="Advertisement" hidden></aside>
+
+    <!-- Editorial Guide for Cafe Owners -->
+    <section id="cafe-guide" class="editorial-guide" aria-labelledby="guide-heading">
+      <div class="guide-header">
+        <span class="guide-kicker">Cafe Guide</span>
+        <h2 id="guide-heading">Simple Ways Coffee Vouchers Bring Guests Back</h2>
+        <p class="guide-lead">From neighborhood espresso bars to weekend coffee carts, a well-crafted voucher turns first-time guests into regulars—no loyalty software needed.</p>
+      </div>
+
+      <div class="guide-cards-grid">
+        <article class="guide-card">
+          <div class="guide-card-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+          </div>
+          <h3>Fill Quiet Afternoons via WhatsApp</h3>
+          <p>Share a crisp <strong>7-day voucher</strong> with regulars or nearby offices around 1:30 PM to keep the espresso bar lively through the afternoon lull.</p>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-card-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg>
+          </div>
+          <h3>Pre-Paid Drink Tokens for Events</h3>
+          <p>Running a pop-up, office catering cart, or wedding bar? Pick the <strong>Drink Token</strong> template, match your brand colors, and print <strong>24 cards per sheet</strong>.</p>
+        </article>
+
+        <article class="guide-card">
+          <div class="guide-card-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+          </div>
+          <h3>Simple Redemption Tracking</h3>
+          <p>Every card gets its own sequential number—like <code>#CAF-001</code> to <code>#CAF-048</code>—so staff can cross off redeemed vouchers at the register in seconds.</p>
+        </article>
+      </div>
+
+      <!-- Quick Printing Tips -->
+      <div class="print-tips-banner">
+        <div class="print-tips-content">
+          <h3>Quick Printing Tips</h3>
+          <ul>
+            <li><strong>Paper:</strong> Print on 250–300 gsm uncoated matte cream or warm kraft cardstock for a crisp, tactile finish.</li>
+            <li><strong>Scale:</strong> Choose <em>Actual Size (100%)</em> when printing so A4 and US Letter trim guides align cleanly.</li>
+            <li><strong>Trimming:</strong> Line up a straight paper trimmer with the outer crop marks for fast, clean edges.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- AdSense Slot 2 (Hidden until activated) -->
+      <aside class="ad-slot ad-slot-guide" aria-label="Advertisement" hidden></aside>
+
+      <!-- FAQ Accordion -->
+      <div class="faq-block" aria-labelledby="faq-heading">
+        <h3 id="faq-heading">Frequently Asked Questions</h3>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is BrewPass free to use?</summary>
+            <p>Yes. Create and export unlimited PNG vouchers and print-ready PDFs with no sign-up and no watermarks.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does automatic numbering work?</summary>
+            <p>Each voucher receives a unique code like <code>#CAF-001</code>. With auto-advance on, BrewPass moves to the next unused number after every share or print batch.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does it support both A4 and US Letter paper?</summary>
+            <p>Yes. Open <em>Design, Numbering &amp; Print</em> to switch between A4 and US Letter, with 8 large vouchers or 24 compact drink tokens per page.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is my cafe information stored online?</summary>
+            <p>No. Your cafe details, chosen style, and numbering stay privately on this device. Use <em>Backup Settings</em> below whenever you want to move them to another tablet.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer with Discreet Backup / Restore / Reset -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>BrewPass</strong>
+        <span>Private &amp; offline-ready · Saved on this device</span>
+      </div>
+      <div class="footer-controls">
+        <button type="button" id="btn-backup-export" class="footer-link-btn" data-tooltip="Save your details and numbering as a backup file.">Backup Settings</button>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <label class="footer-link-btn footer-file-label" for="input-backup-import" data-tooltip="Load a previously saved BrewPass backup file.">
+          Restore
+          <input type="file" id="input-backup-import" accept="application/json" hidden>
+        </label>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <button type="button" id="btn-reset-defaults" class="footer-link-btn footer-link-danger" data-tooltip="Restore the default sample voucher.">Reset</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Dedicated Mount for Quick Browser Print (@media print) -->
+  <div id="print-sheet-mount" class="print-sheet-mount" aria-hidden="true"></div>
+
+  <!-- Accessible Floating Tooltip -->
+  <div id="bp-tooltip" class="bp-tooltip" role="tooltip" hidden></div>
+
+  <!-- Toast Feedback Region -->
+  <div id="bp-toast" class="bp-toast" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

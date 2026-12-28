@@ -1,0 +1,22 @@
+# BrewPass — Cafe Token & Coffee Voucher Generator
+
+> A free, instant, privacy-first web utility for independent cafes, specialty coffee bars, bakery-bistros, and coffee carts to design digital coffee vouchers and print-ready N-up drink token sheets.
+
+## Summary
+BrewPass runs 100% locally in the browser with zero sign-up, zero watermarks, and zero server uploads. Cafe owners and baristas can customize minimalist editorial coffee vouchers in seconds, share high-resolution PNG vouchers directly to WhatsApp or social apps, and export multi-page A4 or US Letter vector PDFs with sequential anti-fraud serial numbers and dashed scissor cut lines.
+
+## Key Capabilities
+- **Minimal 5-Field Editor:** Top cafe label/kicker, main display headline, solid signature offer badge, valid-until date (with +7 Days, +30 Days, and No Expiry shortcuts), and website or Instagram handle.
+- **4 Specialty Cafe Themes:**
+  1. Editorial Classic (Crisp white stationery, dark espresso serif, roasted brown `#5C4028` badge)
+  2. Dark Roast Espresso (Deep `#1F1611` canvas, warm cream typography, caramel gold `#C88A4B` badge)
+  3. Warm Kraft & Matcha (Warm oat-kraft `#F4EDE2` background, espresso typography, botanical matcha `#2E5A36` badge)
+  4. Counter Drink Token (Compact square counter token with bold item name and prominent serial code)
+- **Digital Share Engine (HTML5 Canvas):** Exports crisp retina-resolution PNG vouchers (`1200×700 px` editorial or `1000×1000 px` square token) with subtle paper grain. Supports native mobile Web Share API (`navigator.share` with PNG file attachment) and desktop PNG download + WhatsApp pre-filled share fallback.
+- **Print-Ready Sheet Engine (jsPDF Vector PDF):** Generates multi-page vector PDFs in **A4 (`210 × 297 mm`)** or **US Letter (`215.9 × 279.4 mm`)** across **8-up Voucher Sheets (`2×4`)** or **24-up Counter Tokens (`3×8`)** for batches of `8`, `16`, `24`, or `48` cards with sequential serial numbers (`#CAF-001`, `#CAF-002`, ...) and optional dashed scissor cut lines + crop marks.
+- **Offline Counter PWA & Local Persistence:** All cafe defaults and auto-incrementing serial numbers are stored exclusively in browser `localStorage` (`brewpass_v1_state`). Works offline at the espresso bar via Service Worker caching.
+
+## Technical & Privacy Notes
+- No account required, no backend database, no customer or coupon data sent to third-party servers.
+- Built with pure semantic HTML5, modern CSS3, and modular ES6+ Vanilla JavaScript.
+- URL: https://brewpass.app/
