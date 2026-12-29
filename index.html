@@ -135,7 +135,10 @@
 
   <!-- jsPDF UMD CDN (Zero Build Tools) -->
   <script defer src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
-  <!-- Vercel Web Analytics -->
+  <!-- Vercel Web Analytics (Official Static HTML Snippet — zero npm needed) -->
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  </script>
   <script defer src="/_vercel/insights/script.js"></script>
   <!-- Modular ES6+ Application Scripts (works on both file:// and HTTP/HTTPS) -->
   <script defer src="js/presets/cafe.js"></script>
