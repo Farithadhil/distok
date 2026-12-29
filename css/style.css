@@ -539,13 +539,14 @@ input {
   width: 100%;
   height: 100%;
   border: 1px solid var(--vc-border, rgba(35, 23, 16, 0.14));
-  padding: clamp(14px, 3.2vw, 28px) clamp(24px, 10%, 62px);
+  padding: clamp(16px, 3.6vw, 28px) clamp(24px, 13.5%, 74px);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: clamp(4px, 1.1vw, 10px);
+  gap: clamp(4px, 1vw, 9px);
+  overflow: hidden;
 }
 
 /* Top-Left Cafe Logo & Right-Side Decorative Pattern */
@@ -635,75 +636,80 @@ input {
 .voucher-kicker {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(0.85rem, 2.2vw, 1.35rem);
+  font-size: clamp(0.75rem, 2.1vw, 1.25rem);
   font-weight: 700;
-  letter-spacing: 0.24em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   color: var(--vc-kicker, #231710);
   line-height: 1.2;
+  white-space: nowrap;
   max-width: 100%;
-  overflow-wrap: anywhere;
 }
 
 .voucher-title {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.85rem, 5.2vw, 3.35rem);
+  font-size: clamp(1.35rem, 5vw, 3.25rem);
   font-weight: 800;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  line-height: 1.02;
+  line-height: 1.05;
   color: var(--vc-title, #140E0A);
+  white-space: nowrap;
   max-width: 100%;
-  overflow-wrap: anywhere;
 }
 
 .voucher-validity {
-  margin: clamp(2px, 0.6vw, 6px) 0 0;
+  margin: clamp(1px, 0.5vw, 5px) 0 0;
   font-family: var(--font-sans);
-  font-size: clamp(0.6rem, 1.35vw, 0.82rem);
+  font-size: clamp(0.55rem, 1.3vw, 0.80rem);
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.15em;
   text-transform: uppercase;
   color: var(--vc-muted, #4A3A2E);
+  white-space: nowrap;
+  max-width: 100%;
 }
 
 .voucher-badge-wrap {
-  margin-top: clamp(4px, 1.2vw, 10px);
-  max-width: 96%;
+  margin-top: clamp(3px, 1vw, 9px);
+  max-width: 100%;
+  display: flex;
+  justify-content: center;
 }
 
 .voucher-offer-badge {
   display: inline-block;
-  padding: clamp(7px, 1.5vw, 11px) clamp(16px, 3.4vw, 30px);
+  padding: clamp(6px, 1.4vw, 10px) clamp(14px, 3vw, 28px);
   background-color: var(--vc-badge-bg, #5C4028);
   color: var(--vc-badge-text, #FFFFFF);
   border-radius: 2px;
   font-family: var(--font-sans);
-  font-size: clamp(0.74rem, 1.75vw, 1.08rem);
+  font-size: clamp(0.66rem, 1.65vw, 1.02rem);
   font-weight: 700;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.13em;
   text-transform: uppercase;
   line-height: 1.2;
+  white-space: nowrap;
   max-width: 100%;
-  overflow-wrap: anywhere;
 }
 
 .voucher-footer {
   margin-top: auto;
-  padding-top: clamp(8px, 1.8vw, 14px);
+  padding-top: clamp(6px, 1.5vw, 12px);
   width: 100%;
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: center;
-  gap: 8px 14px;
+  gap: 8px 12px;
   font-family: var(--font-sans);
-  font-size: clamp(0.56rem, 1.2vw, 0.74rem);
+  font-size: clamp(0.52rem, 1.15vw, 0.72rem);
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--vc-footer, #5C4A3B);
+  white-space: nowrap;
 }
 
 .voucher-serial {
@@ -1303,6 +1309,23 @@ input {
   font-size: 0.72rem;
   font-weight: 600;
   color: var(--text-soft);
+}
+
+.char-counter {
+  font-size: 0.72rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-soft);
+  transition: color var(--transition-fast);
+}
+
+.char-counter.is-near-limit {
+  color: #B45309;
+}
+
+.char-counter.is-at-limit {
+  color: var(--danger-roast);
+  font-weight: 700;
 }
 
 .logo-uploader-bar {

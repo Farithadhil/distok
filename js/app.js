@@ -45,6 +45,7 @@
     dom.modeDigitalBtn = document.getElementById('mode-digital-btn');
     dom.modeSheetBtn = document.getElementById('mode-sheet-btn');
     dom.voucherCard = document.getElementById('voucher-card');
+    dom.voucherInnerFrame = dom.voucherCard ? dom.voucherCard.querySelector('.voucher-inner-frame') : null;
     dom.previewLogoSlot = document.getElementById('preview-logo-slot');
     dom.btnCardLogoTrigger = document.getElementById('btn-card-logo-trigger');
     dom.previewLogoImg = document.getElementById('preview-logo-img');
@@ -54,6 +55,7 @@
     dom.previewValidity = document.getElementById('preview-validity');
     dom.previewBadgeWrap = document.querySelector('.voucher-badge-wrap');
     dom.previewOffer = document.getElementById('preview-offer');
+    dom.previewFooter = dom.voucherCard ? dom.voucherCard.querySelector('.voucher-footer') : null;
     dom.previewWebsite = document.getElementById('preview-website');
     dom.previewSerial = document.getElementById('preview-serial');
     dom.btnEditTemplate = document.getElementById('btn-edit-template');
@@ -73,13 +75,18 @@
     dom.btnChangeLogo = document.getElementById('btn-change-logo');
     dom.btnRemoveLogo = document.getElementById('btn-remove-logo');
 
-    // 5 Minimal Inputs
+    // 5 Minimal Inputs & Character Counters
     dom.inputKicker = document.getElementById('input-kicker');
     dom.inputTitle = document.getElementById('input-title');
     dom.inputOffer = document.getElementById('input-offer');
     dom.inputDate = document.getElementById('input-date');
     dom.inputWebsite = document.getElementById('input-website');
     dom.btnNoExpiry = document.getElementById('btn-no-expiry');
+    dom.countKicker = document.getElementById('count-kicker');
+    dom.countTitle = document.getElementById('count-title');
+    dom.countOffer = document.getElementById('count-offer');
+    dom.countWebsite = document.getElementById('count-website');
+    dom.countSerialPrefix = document.getElementById('count-serial-prefix');
 
     // Drawer Settings & Brand Colors
     dom.brandColorsPanel = document.getElementById('brand-colors-panel');
@@ -411,6 +418,8 @@
       dom.pagesTotalHint.textContent = `${totalCount} vouchers total`;
     }
 
+    updateCharCounters();
+
     // Render Miniature Print Sheet Preview (Page 1 representation)
     renderMiniPrintSheet({
       theme,
@@ -424,6 +433,100 @@
       startNum,
       patternSvg
     });
+
+    // Auto-shrink Digital Card typography so no text wraps or touches borders
+    fitPreviewText();
+  }
+
+  const FIELD_LIMITS = {
+    kicker: 24,
+    title: 18,
+    offer: 28,
+    website: 34,
+    serialPrefix: 6
+  };
+
+  function setCounterText(counterEl, value, limit) {
+    if (!counterEl) return;
+    const len = String(value ?? '').length;
+    counterEl.textContent = `${len}/${limit}`;
+    counterEl.classList.toggle('is-near-limit', len >= Math.ceil(limit * 0.85) && len < limit);
+    counterEl.classList.toggle('is-at-limit', len >= limit);
+  }
+
+  function updateCharCounters() {
+    setCounterText(dom.countKicker, state.kicker, FIELD_LIMITS.kicker);
+    setCounterText(dom.countTitle, state.title, FIELD_LIMITS.title);
+    setCounterText(dom.countOffer, state.offer, FIELD_LIMITS.offer);
+    setCounterText(dom.countWebsite, state.website, FIELD_LIMITS.website);
+    setCounterText(dom.countSerialPrefix, state.serialPrefix, FIELD_LIMITS.serialPrefix);
+  }
+
+  /**
+   * Auto-fit every single line inside the Digital Card so longer text smoothly
+   * shrinks to fit cleanly on 1 line inside the inner frame.
+   */
+  function fitSingleElement(el, maxWidth, startPx, minPx) {
+    if (!el || el.hidden || maxWidth <= 0) return;
+    let size = startPx;
+    el.style.fontSize = `${size.toFixed(1)}px`;
+    while (size > minPx && el.scrollWidth > maxWidth) {
+      size -= 0.75;
+      el.style.fontSize = `${size.toFixed(1)}px`;
+    }
+  }
+
+  function fitPreviewText() {
+    if (!dom.voucherCard || !dom.voucherInnerFrame || !dom.digitalPanel || dom.digitalPanel.hidden) {
+      return;
+    }
+
+    const frameStyle = window.getComputedStyle(dom.voucherInnerFrame);
+    const padX =
+      (parseFloat(frameStyle.paddingLeft) || 0) + (parseFloat(frameStyle.paddingRight) || 0);
+    const cardW = dom.voucherCard.clientWidth;
+    if (!cardW) return;
+
+    const scale = cardW / 540;
+    const innerContentW = Math.max(120, dom.voucherInnerFrame.clientWidth - padX);
+
+    // 1. Top Cafe Name / Kicker (keep clear of top-left logo box)
+    const kickerMaxW = innerContentW * 0.90;
+    fitSingleElement(dom.previewKicker, kickerMaxW, 20 * scale, 9);
+
+    // 2. Main Display Title (always stays 1 crisp line — never wraps onto top/bottom borders)
+    fitSingleElement(dom.previewTitle, innerContentW, 52 * scale, 16);
+
+    // 3. Valid Until line
+    fitSingleElement(dom.previewValidity, innerContentW, 12.5 * scale, 7.5);
+
+    // 4. Offer Badge text (account for horizontal badge padding)
+    if (dom.previewOffer && !dom.previewBadgeWrap?.hidden) {
+      const badgeStyle = window.getComputedStyle(dom.previewOffer);
+      const badgePadX =
+        (parseFloat(badgeStyle.paddingLeft) || 0) + (parseFloat(badgeStyle.paddingRight) || 0);
+      const offerStart = 16 * scale;
+      let size = offerStart;
+      dom.previewOffer.style.fontSize = `${size.toFixed(1)}px`;
+      while (size > 8.5 && dom.previewOffer.scrollWidth > innerContentW) {
+        size -= 0.5;
+        dom.previewOffer.style.fontSize = `${size.toFixed(1)}px`;
+      }
+      // Guard if padding alone pushed badge close to edge
+      if (dom.previewOffer.getBoundingClientRect().width > innerContentW + 2 && size > 8.5) {
+        dom.previewOffer.style.fontSize = `${Math.max(8.5, size - badgePadX * 0.05).toFixed(1)}px`;
+      }
+    }
+
+    // 5. Footer (Website + Serial #)
+    if (dom.previewFooter) {
+      let size = 11.5 * scale;
+      dom.previewFooter.style.fontSize = `${size.toFixed(1)}px`;
+      while (size > 7 && dom.previewFooter.scrollWidth > innerContentW) {
+        size -= 0.4;
+        dom.previewFooter.style.fontSize = `${size.toFixed(1)}px`;
+      }
+    }
   }
 
   function renderMiniPrintSheet({
@@ -528,6 +631,10 @@
     dom.modeDigitalBtn.setAttribute('aria-selected', String(isDigital));
     dom.modeSheetBtn.classList.toggle('is-active', !isDigital);
     dom.modeSheetBtn.setAttribute('aria-selected', String(!isDigital));
+
+    if (isDigital) {
+      requestAnimationFrame(fitPreviewText);
+    }
   }
 
   function updateState(patch, { syncInputs = false } = {}) {
@@ -1363,8 +1470,11 @@
     bindEvents();
     initTooltips();
     registerServiceWorker();
-    // Pre-warm Canvas Google Fonts in background so first PNG share/save is instant
-    ensureCanvasFonts();
+    window.addEventListener('resize', fitPreviewText, { passive: true });
+    // Pre-warm Canvas Google Fonts in background and re-fit preview text once loaded
+    ensureCanvasFonts().then(() => {
+      requestAnimationFrame(fitPreviewText);
+    });
   }
 
   if (document.readyState === 'loading') {

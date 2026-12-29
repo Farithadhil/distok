@@ -127,6 +127,10 @@
   .print-card-footer {
     position: relative;
     z-index: 2;
+    max-width: 78%;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   .print-page.grid-3x8 .print-card-cell {

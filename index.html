@@ -358,29 +358,38 @@
 
             <!-- 1. Cafe Name -->
             <div class="field-group">
-              <label for="input-kicker" class="field-label">
-                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/></svg>
-                <span>Cafe Name</span>
-              </label>
-              <input id="input-kicker" name="kicker" type="text" class="cafe-input" maxlength="40" value="COFFEE" placeholder="COFFEE or ROAST &amp; CO." autocomplete="organization">
+              <div class="field-label-row">
+                <label for="input-kicker" class="field-label">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/></svg>
+                  <span>Cafe Name</span>
+                </label>
+                <span class="char-counter" id="count-kicker" aria-live="polite">6/24</span>
+              </div>
+              <input id="input-kicker" name="kicker" type="text" class="cafe-input" maxlength="24" value="COFFEE" placeholder="COFFEE or ROAST &amp; CO." autocomplete="organization">
             </div>
 
             <!-- 2. Title -->
             <div class="field-group">
-              <label for="input-title" class="field-label">
-                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
-                <span>Title</span>
-              </label>
-              <input id="input-title" name="title" type="text" class="cafe-input" maxlength="32" value="VOUCHER" placeholder="VOUCHER, FREE LATTE, DRINK TOKEN">
+              <div class="field-label-row">
+                <label for="input-title" class="field-label">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>
+                  <span>Title</span>
+                </label>
+                <span class="char-counter" id="count-title" aria-live="polite">7/18</span>
+              </div>
+              <input id="input-title" name="title" type="text" class="cafe-input" maxlength="18" value="VOUCHER" placeholder="VOUCHER, FREE LATTE, DRINK TOKEN">
             </div>
 
             <!-- 3. Offer -->
             <div class="field-group">
-              <label for="input-offer" class="field-label">
-                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>
-                <span>Offer</span>
-              </label>
-              <input id="input-offer" name="offer" type="text" class="cafe-input" maxlength="44" value="DISCOUNT 35% OFF" placeholder="DISCOUNT 35% OFF, BUY 1 GET 1, 1 FREE ESPRESSO">
+              <div class="field-label-row">
+                <label for="input-offer" class="field-label">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></svg>
+                  <span>Offer</span>
+                </label>
+                <span class="char-counter" id="count-offer" aria-live="polite">16/28</span>
+              </div>
+              <input id="input-offer" name="offer" type="text" class="cafe-input" maxlength="28" value="DISCOUNT 35% OFF" placeholder="DISCOUNT 35% OFF, BUY 1 GET 1">
             </div>
 
             <!-- 4. Valid Until -->
@@ -401,11 +410,14 @@
 
             <!-- 5. Website or Instagram -->
             <div class="field-group">
-              <label for="input-website" class="field-label">
-                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-                <span>Website or Instagram</span>
-              </label>
-              <input id="input-website" name="website" type="text" class="cafe-input" maxlength="52" value="WWW.YOURCAFESITE.COM" placeholder="WWW.YOURCAFESITE.COM or @YOURCAFE" autocomplete="url">
+              <div class="field-label-row">
+                <label for="input-website" class="field-label">
+                  <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  <span>Website or Instagram</span>
+                </label>
+                <span class="char-counter" id="count-website" aria-live="polite">20/34</span>
+              </div>
+              <input id="input-website" name="website" type="text" class="cafe-input" maxlength="34" value="WWW.YOURCAFESITE.COM" placeholder="WWW.YOURCAFESITE.COM or @YOURCAFE" autocomplete="url">
             </div>
           </form>
 
@@ -494,8 +506,11 @@
 
                 <div id="serial-controls-wrap" class="serial-controls-grid">
                   <div class="field-group-compact">
-                    <label for="input-serial-prefix" class="compact-label">Prefix</label>
-                    <input id="input-serial-prefix" type="text" class="cafe-input cafe-input-sm" maxlength="10" value="CAF-" placeholder="CAF-">
+                    <div class="compact-label-row">
+                      <label for="input-serial-prefix" class="compact-label">Prefix</label>
+                      <span class="char-counter" id="count-serial-prefix" aria-live="polite">4/6</span>
+                    </div>
+                    <input id="input-serial-prefix" type="text" class="cafe-input cafe-input-sm" maxlength="6" value="CAF-" placeholder="CAF-">
                   </div>
                   <div class="field-group-compact">
                     <label for="input-serial-number" class="compact-label">Start From</label>

@@ -19,12 +19,12 @@
 
     return {
       ...state,
-      kicker: typeof state.kicker === 'string' ? state.kicker.slice(0, 40) : preset.defaultFields.kicker,
-      title: typeof state.title === 'string' ? state.title.slice(0, 32) : preset.defaultFields.title,
-      offer: typeof state.offer === 'string' ? state.offer.slice(0, 44) : preset.defaultFields.offer,
+      kicker: typeof state.kicker === 'string' ? state.kicker.slice(0, 24) : preset.defaultFields.kicker,
+      title: typeof state.title === 'string' ? state.title.slice(0, 18) : preset.defaultFields.title,
+      offer: typeof state.offer === 'string' ? state.offer.slice(0, 28) : preset.defaultFields.offer,
       validDate: typeof state.validDate === 'string' ? state.validDate : preset.defaultFields.validDate,
       noExpiry: Boolean(state.noExpiry),
-      website: typeof state.website === 'string' ? state.website.slice(0, 52) : preset.defaultFields.website,
+      website: typeof state.website === 'string' ? state.website.slice(0, 34) : preset.defaultFields.website,
       logoDataUrl:
         typeof state.logoDataUrl === 'string' && state.logoDataUrl.startsWith('data:image/')
           ? state.logoDataUrl
@@ -49,7 +49,7 @@
           : preset.defaultFields.customText,
       showSerial: Boolean(state.showSerial),
       serialPrefix:
-        typeof state.serialPrefix === 'string' ? state.serialPrefix.slice(0, 10) : preset.defaultFields.serialPrefix,
+        typeof state.serialPrefix === 'string' ? state.serialPrefix.slice(0, 6) : preset.defaultFields.serialPrefix,
       serialNumber: Math.max(1, Math.min(999999, parseInt(state.serialNumber, 10) || 1)),
       autoIncrement: Boolean(state.autoIncrement),
       themeId:
