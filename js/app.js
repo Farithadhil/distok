@@ -1,5 +1,5 @@
 /**
- * BrewPass Application Controller (ES6+)
+ * DisTok Application Controller (ES6+)
  * Connects minimal inputs, instant live editorial preview, print sheet preview,
  * dual export engines (Canvas PNG + jsPDF), accessible tooltips, and persistence.
  * Works seamlessly on both local file:// and HTTP/HTTPS (Vercel) origins.
@@ -7,7 +7,7 @@
 (() => {
   'use strict';
 
-  const BP = (window.BrewPass = window.BrewPass || {});
+  const BP = (window.DisTok = window.DisTok || {});
   const ACTIVE_PRESET = BP.presets.cafe;
   const { getThemeById, getGridPresetById, formatSerialCode, formatValidityLine, normalizeHex } = BP.utils;
   const { loadState, saveState, resetState, advanceSerial, exportStateBackup, parseStateBackup } = BP.storage;
@@ -599,7 +599,7 @@
         try {
           await navigator.share({
             files: [pngFile],
-            title: `${state.kicker || 'BrewPass'} — ${state.title || 'Coffee Voucher'}`,
+            title: `${state.kicker || 'DisTok'} — ${state.title || 'Coffee Voucher'}`,
             text: caption
           });
           sharedOrExported = true;
@@ -1318,7 +1318,7 @@
         renderPreview();
         showToast('Saved settings restored.');
       } catch {
-        showToast('Could not read that file. Please choose a valid BrewPass backup.');
+        showToast('Could not read that file. Please choose a valid DisTok backup.');
       } finally {
         e.target.value = '';
       }

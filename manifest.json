@@ -1,7 +1,7 @@
 {
-  "name": "BrewPass — Cafe Token & Coffee Voucher Generator",
-  "short_name": "BrewPass",
-  "description": "Create editorial digital coffee vouchers for WhatsApp and print-ready A4 or US Letter cafe drink token sheets with sequential serial numbers.",
+  "name": "DisTok — Discounts, Tokens & Vouchers – Made Simple.",
+  "short_name": "DisTok",
+  "description": "Free, offline-ready discount voucher, coupon, and drink token generator. Share crisp PNGs on WhatsApp or export print-ready A4 and US Letter PDF sheets.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -11,7 +11,7 @@
   "categories": ["business", "productivity", "utilities"],
   "icons": [
     {
-      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23231710'/%3E%3Crect x='44' y='44' width='424' height='424' rx='76' fill='none' stroke='%23C88A4B' stroke-width='12' stroke-opacity='0.55'/%3E%3Cpath d='M156 212h160v84c0 44.2-35.8 80-80 80s-80-35.8-80-80v-84z' fill='%23FAF6F1'/%3E%3Cpath d='M316 228h28c26.5 0 48 21.5 48 48s-21.5 48-48 48h-28' fill='none' stroke='%23FAF6F1' stroke-width='26' stroke-linecap='round'/%3E%3Crect x='136' y='386' width='200' height='22' rx='11' fill='%23C88A4B'/%3E%3Cpath d='M198 164c0-18 14-26 14-44M246 164c0-18 14-26 14-44M294 164c0-18 14-26 14-44' fill='none' stroke='%23C88A4B' stroke-width='14' stroke-linecap='round'/%3E%3C/svg%3E",
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%23231710'/%3E%3Crect x='44' y='44' width='424' height='424' rx='76' fill='none' stroke='%23C88A4B' stroke-width='12' stroke-opacity='0.55'/%3E%3Cpath d='M120 198a18 18 0 0 1 18-18h236a18 18 0 0 1 18 18v32a32 32 0 0 0 0 64v32a18 18 0 0 1-18 18H138a18 18 0 0 1-18-18v-32a32 32 0 0 0 0-64v-32Z' fill='%23FAF6F1'/%3E%3Cline x1='280' y1='206' x2='280' y2='236' stroke='%235C4028' stroke-width='18' stroke-linecap='round'/%3E%3Cline x1='280' y1='256' x2='280' y2='286' stroke='%235C4028' stroke-width='18' stroke-linecap='round'/%3E%3Cline x1='280' y1='306' x2='280' y2='336' stroke='%235C4028' stroke-width='18' stroke-linecap='round'/%3E%3C/svg%3E",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"

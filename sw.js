@@ -1,4 +1,4 @@
-const CACHE_NAME = 'brewpass-v2-shell';
+const CACHE_NAME = 'distok-v3-shell';
 const CORE_ASSETS = [
   './',
   './index.html',

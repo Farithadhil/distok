@@ -1,6 +1,10 @@
-# BrewPass (`distok`)
+# DisTok 🎫
 
-A fast, offline-ready **discount voucher, coffee coupon, and drink token generator** built with semantic HTML5, modern CSS3, and modular Vanilla JavaScript — zero frameworks, zero build tools.
+**Discounts, Tokens & Vouchers – Made Simple.**
+
+Live app: **https://distok.vercel.app**
+
+A fast, offline-ready **discount voucher, coupon, and drink token generator** built with semantic HTML5, modern CSS3, and modular Vanilla JavaScript — zero frameworks, zero build tools.
 
 ## Features
 

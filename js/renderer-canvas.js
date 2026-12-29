@@ -1,5 +1,5 @@
 /**
- * BrewPass Digital Share Engine — High-Resolution HTML5 Canvas PNG Renderer (ES6+)
+ * DisTok Digital Share Engine — High-Resolution HTML5 Canvas PNG Renderer (ES6+)
  *
  * Renders crisp retina vouchers (1200×700 px editorial / 1000×1000 px counter token)
  * with non-blocking Google Font readiness, subtle paper grain, and exact tracked typography.
@@ -7,7 +7,7 @@
 (() => {
   'use strict';
 
-  const BP = (window.BrewPass = window.BrewPass || {});
+  const BP = (window.DisTok = window.DisTok || {});
 
   async function ensureCanvasFonts() {
     if (!document.fonts) return;

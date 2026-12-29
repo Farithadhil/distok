@@ -1,5 +1,5 @@
 /**
- * BrewPass Phase 1 Preset Module — Specialty Cafe & Coffee Bar (ES6+)
+ * DisTok Phase 1 Preset Module — Specialty Cafe & Coffee Bar (ES6+)
  *
  * Includes category defaults, templates, 4 visual styles, print layouts,
  * and shared vector right-side decorative patterns (SVG + Canvas 2D + jsPDF).
@@ -7,7 +7,7 @@
 (() => {
   'use strict';
 
-  const BP = (window.BrewPass = window.BrewPass || {});
+  const BP = (window.DisTok = window.DisTok || {});
   BP.presets = BP.presets || {};
 
   const cafePreset = {

@@ -1,12 +1,13 @@
 /**
- * BrewPass Modular Storage — Versioned localStorage state & serial counter manager (ES6+)
+ * DisTok Modular Storage — Versioned localStorage state & serial counter manager (ES6+)
  */
 (() => {
   'use strict';
 
-  const BP = (window.BrewPass = window.BrewPass || {});
+  const BP = (window.DisTok = window.DisTok || {});
 
-  const STORAGE_KEY = 'brewpass_v1_state';
+  const STORAGE_KEY = 'distok_v1_state';
+  const LEGACY_STORAGE_KEY = 'brewpass_v1_state';
   const SCHEMA_VERSION = 2;
 
   function sanitizeState(state, preset) {
@@ -74,7 +75,9 @@
     };
 
     try {
-      const raw = window.localStorage.getItem(STORAGE_KEY);
+      const raw =
+        window.localStorage.getItem(STORAGE_KEY) ||
+        window.localStorage.getItem(LEGACY_STORAGE_KEY);
       if (!raw) return defaults;
 
       const parsed = JSON.parse(raw);
@@ -137,7 +140,7 @@
 
   function exportStateBackup(state) {
     const backup = {
-      app: 'BrewPass',
+      app: 'DisTok',
       version: SCHEMA_VERSION,
       exportedAt: new Date().toISOString(),
       state
@@ -146,7 +149,7 @@
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
-    link.download = `brewpass-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    link.download = `distok-backup-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.appendChild(link);
     link.click();
     link.remove();

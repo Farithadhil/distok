@@ -1,5 +1,5 @@
 /**
- * BrewPass Print Sheet Engine — Vector A4 & US Letter N-Up PDF Generator via jsPDF (ES6+)
+ * DisTok Print Sheet Engine — Vector A4 & US Letter N-Up PDF Generator via jsPDF (ES6+)
  *
  * Generates multi-page vector PDFs with sequential anti-fraud serial numbers,
  * dashed scissor cut lines, and corner crop marks across 8-up (2×4) and 24-up (3×8) grids.
@@ -7,7 +7,7 @@
 (() => {
   'use strict';
 
-  const BP = (window.BrewPass = window.BrewPass || {});
+  const BP = (window.DisTok = window.DisTok || {});
   const JSPDF_CDN_URL = 'https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js';
 
   function ensureJsPdfLoaded() {
@@ -346,9 +346,9 @@
     });
 
     doc.setProperties({
-      title: `${state.kicker || 'BrewPass'} — ${state.title || 'Coffee Vouchers'} (${paper.label})`,
+      title: `${state.kicker || 'DisTok'} — ${state.title || 'Coffee Vouchers'} (${paper.label})`,
       subject: 'Printable Cafe Vouchers & Drink Tokens',
-      creator: 'BrewPass Studio'
+      creator: 'DisTok'
     });
 
     const marginMm = paper.marginMm;
@@ -410,14 +410,14 @@
         ? formatSerialCode(state.serialPrefix, startNum + pageStartIndex + cardsOnThisPage - 1)
         : '';
       const serialRangeText = state.showSerial ? `  ·  ${firstPageSerial}–${lastPageSerial}` : '';
-      const metaFooter = `BrewPass  ·  ${paper.label} (${grid.shortLabel})  ·  Page ${page + 1} of ${pageCount}${serialRangeText}  ·  Print at 100% scale`;
+      const metaFooter = `DisTok  ·  ${paper.label} (${grid.shortLabel})  ·  Page ${page + 1} of ${pageCount}${serialRangeText}  ·  Print at 100% scale`;
       doc.text(metaFooter, paper.widthMm / 2, paper.heightMm - 3.6, { align: 'center' });
     }
 
     const firstCode = state.showSerial
       ? formatSerialCode(state.serialPrefix, startNum).replace(/[^A-Z0-9-]/gi, '')
       : 'BATCH';
-    const filename = `brewpass-${paper.id}-${grid.cols}x${grid.rows}-${firstCode}.pdf`;
+    const filename = `distok-${paper.id}-${grid.cols}x${grid.rows}-${firstCode}.pdf`;
     doc.save(filename);
 
     return {
