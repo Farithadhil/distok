@@ -1,14 +1,14 @@
-const CACHE_NAME = 'distok-v3-shell';
+const CACHE_NAME = 'distok-v4-shell';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './css/style.css',
-  './css/print.css',
-  './js/presets/cafe.js',
-  './js/storage.js',
-  './js/renderer-canvas.js',
-  './js/renderer-pdf.js',
-  './js/app.js',
+  './css/style.css?v=4',
+  './css/print.css?v=4',
+  './js/presets/cafe.js?v=4',
+  './js/storage.js?v=4',
+  './js/renderer-canvas.js?v=4',
+  './js/renderer-pdf.js?v=4',
+  './js/app.js?v=4',
   './manifest.json'
 ];
 
