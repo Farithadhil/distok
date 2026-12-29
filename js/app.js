@@ -116,6 +116,12 @@
     dom.inputBackupImport = document.getElementById('input-backup-import');
     dom.btnResetDefaults = document.getElementById('btn-reset-defaults');
 
+    // Mobile Bottom Navigation
+    dom.mnavPreview = document.getElementById('mnav-preview');
+    dom.mnavEdit = document.getElementById('mnav-edit');
+    dom.mnavShare = document.getElementById('mnav-share');
+    dom.mnavPdf = document.getElementById('mnav-pdf');
+
     // Overlays & Print Mount
     dom.printMount = document.getElementById('print-sheet-mount');
     dom.tooltip = document.getElementById('bp-tooltip');
@@ -1020,7 +1026,9 @@
     resetArmed = false;
     clearTimeout(resetConfirmArmTimer);
     if (dom.btnResetDefaults) {
-      dom.btnResetDefaults.textContent = 'Reset';
+      const labelSpan = dom.btnResetDefaults.querySelector('span');
+      if (labelSpan) labelSpan.textContent = 'Reset';
+      else dom.btnResetDefaults.textContent = 'Reset';
       dom.btnResetDefaults.classList.remove('is-armed');
     }
   }
@@ -1409,6 +1417,29 @@
     dom.btnDownloadPdf.addEventListener('click', handleDownloadPrintPdf);
     dom.btnQuickPrint.addEventListener('click', handleQuickPrint);
 
+    // Mobile Bottom Navigation Bar actions
+    if (dom.mnavPreview) {
+      dom.mnavPreview.addEventListener('click', () => {
+        const stage = document.querySelector('.preview-stage-card');
+        if (stage) stage.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+    if (dom.mnavEdit) {
+      dom.mnavEdit.addEventListener('click', () => {
+        if (dom.editorCard) {
+          dom.editorCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          dom.editorCard.classList.add('is-highlighted');
+          setTimeout(() => dom.editorCard.classList.remove('is-highlighted'), 1400);
+        }
+      });
+    }
+    if (dom.mnavShare) {
+      dom.mnavShare.addEventListener('click', handleShareDigitalVoucher);
+    }
+    if (dom.mnavPdf) {
+      dom.mnavPdf.addEventListener('click', handleDownloadPrintPdf);
+    }
+
     // Footer Backup / Restore / Reset
     dom.btnBackupExport.addEventListener('click', () => {
       exportStateBackup(state);
@@ -1434,7 +1465,9 @@
     dom.btnResetDefaults.addEventListener('click', () => {
       if (!resetArmed) {
         resetArmed = true;
-        dom.btnResetDefaults.textContent = 'Confirm Reset?';
+        const labelSpan = dom.btnResetDefaults.querySelector('span');
+        if (labelSpan) labelSpan.textContent = 'Confirm?';
+        else dom.btnResetDefaults.textContent = 'Confirm?';
         dom.btnResetDefaults.classList.add('is-armed');
         clearTimeout(resetConfirmArmTimer);
         resetConfirmArmTimer = setTimeout(disarmResetButton, 4000);

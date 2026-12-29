@@ -25,6 +25,7 @@
   .site-header,
   .workspace,
   .site-footer,
+  .mobile-bottom-nav,
   .bp-tooltip,
   .bp-toast {
     display: none !important;
