@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" fill="none" role="img" aria-label="24-per-sheet printable drink tokens on A4 and US Letter PDF">
+  <rect width="800" height="450" fill="#F5EDE3"/>
+  <!-- Soft decorative frame -->
+  <rect x="44" y="34" width="712" height="382" rx="22" fill="#EFE4D6"/>
+  <!-- A4 Print Sheet -->
+  <g transform="translate(178,52)">
+    <rect x="-5" y="-5" width="320" height="356" rx="14" fill="#BE8041" opacity="0.14"/>
+    <rect width="310" height="346" rx="10" fill="#FFFFFF" stroke="#B7793A" stroke-width="1.8"/>
+    <!-- Hairline dashed cut guides grid (3 x 6 preview representing 3 x 8) -->
+    <g stroke="#D5C6B5" stroke-width="1" stroke-dasharray="4 3">
+      <line x1="108" y1="18" x2="108" y2="328"/>
+      <line x1="202" y1="18" x2="202" y2="328"/>
+      <line x1="18" y1="70" x2="292" y2="70"/>
+      <line x1="18" y1="122" x2="292" y2="122"/>
+      <line x1="18" y1="174" x2="292" y2="174"/>
+      <line x1="18" y1="226" x2="292" y2="226"/>
+      <line x1="18" y1="278" x2="292" y2="278"/>
+    </g>
+    <!-- Mini token cards inside cells -->
+    <g transform="translate(24,25)">
+      <!-- Row 1 -->
+      <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+      <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+      <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+      <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#001</text>
+
+      <g transform="translate(92,0)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#002</text>
+      </g>
+      <g transform="translate(184,0)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#003</text>
+      </g>
+      <!-- Row 2 -->
+      <g transform="translate(0,52)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#BE8041"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#004</text>
+      </g>
+      <g transform="translate(92,52)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#BE8041"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#005</text>
+      </g>
+      <g transform="translate(184,52)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#BE8041"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#006</text>
+      </g>
+      <!-- Row 3 -->
+      <g transform="translate(0,104)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#007</text>
+      </g>
+      <g transform="translate(92,104)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#008</text>
+      </g>
+      <g transform="translate(184,104)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#009</text>
+      </g>
+      <!-- Row 4 -->
+      <g transform="translate(0,156)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#2E5A36"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#010</text>
+      </g>
+      <g transform="translate(92,156)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#2E5A36"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#011</text>
+      </g>
+      <g transform="translate(184,156)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#2E5A36"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#012</text>
+      </g>
+      <!-- Row 5 -->
+      <g transform="translate(0,208)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#013</text>
+      </g>
+      <g transform="translate(92,208)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#014</text>
+      </g>
+      <g transform="translate(184,208)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#015</text>
+      </g>
+      <!-- Row 6 -->
+      <g transform="translate(0,260)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#016</text>
+      </g>
+      <g transform="translate(92,260)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#017</text>
+      </g>
+      <g transform="translate(184,260)">
+        <rect width="78" height="39" rx="3" fill="#FAF6F1" stroke="#E5DACD"/>
+        <rect x="14" y="21" width="50" height="9" rx="1.5" fill="#5C4028"/>
+        <text x="39" y="14" text-anchor="middle" font-family="Georgia, serif" font-size="8.5" font-weight="700" fill="#231710">TOKEN</text>
+        <text x="72" y="36" text-anchor="end" font-family="'Plus Jakarta Sans', sans-serif" font-size="5" font-weight="700" fill="#8A7564">#018</text>
+      </g>
+    </g>
+  </g>
+  <!-- Right callout cards -->
+  <g transform="translate(524,108)">
+    <rect width="176" height="62" rx="13" fill="#FFFFFF" stroke="#B7793A" stroke-width="1.6"/>
+    <text x="18" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#231710">24 Tokens / Sheet</text>
+    <text x="18" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600" fill="#6B5747">A4 &amp; US Letter Vector PDF</text>
+  </g>
+  <g transform="translate(524,186)">
+    <rect width="176" height="62" rx="13" fill="#422C1B"/>
+    <text x="18" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-size="13" font-weight="700" fill="#FAF6F1">0.08 mm Cut Lines</text>
+    <text x="18" y="45" font-family="'Plus Jakarta Sans', sans-serif" font-size="10.5" font-weight="600" fill="#E6C198">Ready for clean trimming</text>
+  </g>
+  <!-- Scissors icon pill -->
+  <g transform="translate(524,268)">
+    <rect width="176" height="46" rx="23" fill="#FAF6F1" stroke="#E5DACD" stroke-width="1.4"/>
+    <circle cx="28" cy="23" r="13" fill="#F3EAE0"/>
+    <path d="M23 19C23 20.66 21.66 22 20 22M23 27C23 25.34 21.66 24 20 24M24 20L34 28M24 26L34 18" stroke="#5C4028" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="49" y="27" font-family="'Plus Jakarta Sans', sans-serif" font-size="11" font-weight="700" fill="#5C4028">250–300 gsm matte</text>
+  </g>
+  <!-- Left label -->
+  <g transform="translate(76,184)">
+    <rect width="78" height="72" rx="12" fill="#FFFFFF" stroke="#E5DACD" stroke-width="1.5"/>
+    <text x="39" y="34" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="18" font-weight="700" fill="#B7793A">48</text>
+    <text x="39" y="51" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="9.5" font-weight="700" fill="#6B5747">2 PAGES</text>
+  </g>
+</svg>

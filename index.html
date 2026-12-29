@@ -32,7 +32,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Stylesheets (versioned to bust browser cache on deploy) -->
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=13">
   <link rel="stylesheet" href="css/print.css?v=4" media="print">
 
   <!-- Structured Data (AI Search & SEO Discovery) -->
@@ -128,6 +128,33 @@
             }
           }
         ]
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://distok.vercel.app/#blog-whatsapp",
+        "headline": "How to Fill Quiet Afternoon Hours with WhatsApp Coffee Vouchers",
+        "description": "Use DisTok's free digital coffee voucher generator to send 7-day PNG discount cards via WhatsApp and boost slow afternoon cafe traffic.",
+        "url": "https://distok.vercel.app/#blog-whatsapp",
+        "author": { "@type": "Organization", "name": "DisTok" },
+        "mainEntityOfPage": "https://distok.vercel.app/#cafe-guide"
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://distok.vercel.app/#blog-events",
+        "headline": "How to Print 24-Per-Sheet Drink Tokens for Events & Pop-Ups (A4 & US Letter)",
+        "description": "Design branded drink tokens and export print-ready A4 or US Letter PDF sheets with 24 numbered cards per page and hairline cut guides.",
+        "url": "https://distok.vercel.app/#blog-events",
+        "author": { "@type": "Organization", "name": "DisTok" },
+        "mainEntityOfPage": "https://distok.vercel.app/#cafe-guide"
+      },
+      {
+        "@type": "BlogPosting",
+        "@id": "https://distok.vercel.app/#blog-numbering",
+        "headline": "Stop Duplicate Redemptions with Numbered Vouchers (No POS Needed)",
+        "description": "Prevent screenshot reuse and coupon fraud using DisTok's auto-advancing sequential voucher numbering on both digital and printed cards.",
+        "url": "https://distok.vercel.app/#blog-numbering",
+        "author": { "@type": "Organization", "name": "DisTok" },
+        "mainEntityOfPage": "https://distok.vercel.app/#cafe-guide"
       }
     ]
   }
@@ -145,7 +172,7 @@
   <script defer src="js/storage.js?v=4"></script>
   <script defer src="js/renderer-canvas.js?v=4"></script>
   <script defer src="js/renderer-pdf.js?v=4"></script>
-  <script defer src="js/app.js?v=4"></script>
+  <script defer src="js/app.js?v=12"></script>
 </head>
 <body>
   <a class="skip-link" href="#workspace">Skip to Voucher Studio</a>
@@ -155,11 +182,13 @@
     <div class="container header-inner">
       <a href="#top" class="brand-lockup" aria-label="DisTok Home">
         <span class="brand-mark" aria-hidden="true">
-          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/>
-            <path d="M13 5v2"/>
-            <path d="M13 17v2"/>
-            <path d="M13 11v2"/>
+          <svg viewBox="0 0 64 64" width="42" height="42" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="64" height="64" rx="16" fill="#231710"/>
+            <rect x="6" y="6" width="52" height="52" rx="11" fill="none" stroke="#C88A4B" stroke-width="2" stroke-opacity="0.6"/>
+            <path d="M16 25a2 2 0 0 1 2-2h28a2 2 0 0 1 2 2v4a4 4 0 0 0 0 8v4a2 2 0 0 1-2 2H18a2 2 0 0 1-2-2v-4a4 4 0 0 0 0-8v-4Z" fill="#FAF6F1"/>
+            <line x1="35" y1="25" x2="35" y2="29" stroke="#5C4028" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="35" y1="32" x2="35" y2="36" stroke="#5C4028" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="35" y1="39" x2="35" y2="43" stroke="#5C4028" stroke-width="2.5" stroke-linecap="round"/>
           </svg>
         </span>
         <span class="brand-text">
@@ -434,7 +463,6 @@
                 <span>Design, Numbering &amp; Print</span>
               </span>
               <span class="drawer-summary-right">
-                <span id="drawer-summary-hint" class="drawer-hint">Editorial Classic · A4</span>
                 <span class="drawer-edit-badge" aria-hidden="true">
                   <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M12 20h9"/>
@@ -586,38 +614,170 @@
     <!-- AdSense Slot 1 (Hidden until activated) -->
     <aside class="ad-slot" aria-label="Advertisement" hidden></aside>
 
-    <!-- Editorial Guide for Cafe Owners -->
-    <section id="cafe-guide" class="editorial-guide" aria-labelledby="guide-heading">
+    <!-- Interactive SEO Blog & Guide Section (Plus Jakarta Sans) -->
+    <section id="cafe-guide" class="editorial-guide blog-section" aria-labelledby="guide-heading">
       <div class="guide-header">
-        <span class="guide-kicker">Cafe Guide</span>
-        <h2 id="guide-heading">Simple Ways Coffee Vouchers Bring Guests Back</h2>
-        <p class="guide-lead">From neighborhood espresso bars to weekend coffee carts, a well-crafted voucher turns first-time guests into regulars—no loyalty software needed.</p>
+        <h2 id="guide-heading">Real Ways Cafes &amp; Small Businesses Use DisTok</h2>
+        <p class="guide-lead">Select a quick guide below to see how independent coffee bars, bakeries, and event pop-ups turn simple vouchers and drink tokens into steady repeat visits.</p>
       </div>
 
-      <div class="guide-cards-grid">
-        <article class="guide-card">
-          <div class="guide-card-icon" aria-hidden="true">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+      <!-- 3 Interactive Blog Selector Cards (with Images) -->
+      <div class="blog-cards-grid" aria-label="DisTok Guides">
+        <button type="button" id="blog-tab-whatsapp" class="blog-card" aria-haspopup="dialog" aria-controls="blog-modal" data-blog-target="whatsapp">
+          <div class="blog-card-media">
+            <img src="assets/blog/whatsapp-vouchers.svg" alt="Smartphone showing a DisTok coffee voucher inside WhatsApp beside a latte cup" loading="lazy" width="800" height="450">
           </div>
-          <h3>Fill Quiet Afternoons via WhatsApp</h3>
-          <p>Share a crisp <strong>7-day voucher</strong> with regulars or nearby offices around 1:30 PM to keep the espresso bar lively through the afternoon lull.</p>
-        </article>
+          <div class="blog-card-content">
+            <div class="blog-card-top">
+              <span class="blog-meta-pill">WhatsApp · 2 min</span>
+            </div>
+            <h3>Fill Quiet Afternoons with WhatsApp Vouchers</h3>
+            <p>Turn slow 2 PM–5 PM hours into steady orders with crisp 7-day digital coffee coupons sent straight to regulars.</p>
+            <span class="blog-card-cta">
+              <span class="blog-cta-label">Read guide</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </button>
 
-        <article class="guide-card">
-          <div class="guide-card-icon" aria-hidden="true">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></svg>
+        <button type="button" id="blog-tab-events" class="blog-card" aria-haspopup="dialog" aria-controls="blog-modal" data-blog-target="events">
+          <div class="blog-card-media">
+            <img src="assets/blog/event-tokens-24.svg" alt="A4 printable sheet with 24 numbered drink tokens and hairline cut guides" loading="lazy" width="800" height="450">
           </div>
-          <h3>Pre-Paid Drink Tokens for Events</h3>
-          <p>Running a pop-up, office catering cart, or wedding bar? Pick the <strong>Drink Token</strong> template, match your brand colors, and print <strong>24 cards per sheet</strong>.</p>
-        </article>
+          <div class="blog-card-content">
+            <div class="blog-card-top">
+              <span class="blog-meta-pill">Print PDF · 2 min</span>
+            </div>
+            <h3>Print 24-Per-Sheet Drink Tokens for Events</h3>
+            <p>Create branded A4 or US Letter drink ticket sheets for weddings, office catering, and weekend pop-up bars in minutes.</p>
+            <span class="blog-card-cta">
+              <span class="blog-cta-label">Read guide</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </button>
 
-        <article class="guide-card">
-          <div class="guide-card-icon" aria-hidden="true">
-            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+        <button type="button" id="blog-tab-numbering" class="blog-card" aria-haspopup="dialog" aria-controls="blog-modal" data-blog-target="numbering">
+          <div class="blog-card-media">
+            <img src="assets/blog/numbered-tracking.svg" alt="Barista register checklist verifying numbered coffee vouchers from #CAF-001 to #CAF-004" loading="lazy" width="800" height="450">
           </div>
-          <h3>Simple Redemption Tracking</h3>
-          <p>Every card gets its own sequential number—like <code>#CAF-001</code> to <code>#CAF-048</code>—so staff can cross off redeemed vouchers at the register in seconds.</p>
-        </article>
+          <div class="blog-card-content">
+            <div class="blog-card-top">
+              <span class="blog-meta-pill">Tracking · 2 min</span>
+            </div>
+            <h3>Stop Duplicate Redemptions Without a POS</h3>
+            <p>Prevent forwarded screenshots and reused coupons with automatic sequential numbering your counter staff can verify fast.</p>
+            <span class="blog-card-cta">
+              <span class="blog-cta-label">Read guide</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </div>
+        </button>
+      </div>
+
+      <!-- Compact Blog Popup Modal (All 3 SEO Articles Present in DOM) -->
+      <div id="blog-modal" class="blog-modal" role="dialog" aria-modal="true" aria-label="DisTok Guide" hidden>
+        <div class="blog-modal-backdrop" data-blog-close></div>
+        <div class="blog-modal-dialog" role="document">
+          <button type="button" class="blog-modal-close" aria-label="Close guide" data-blog-close>
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+
+          <div class="blog-modal-scroll">
+            <!-- Blog 1 -->
+            <article id="blog-whatsapp" class="blog-article" data-blog-panel="whatsapp" hidden>
+              <div class="blog-article-media">
+                <img src="assets/blog/whatsapp-vouchers.svg" alt="Smartphone showing a DisTok coffee voucher inside WhatsApp beside a latte cup" width="800" height="450">
+              </div>
+              <div class="blog-article-inner">
+                <div class="blog-article-header">
+                  <span class="blog-article-badge">WhatsApp Marketing · 2 min read</span>
+                  <h3>How to Fill Quiet Afternoon Hours with WhatsApp Coffee Vouchers</h3>
+                  <p class="blog-article-intro">Most cafes stay packed until 11 AM, then go quiet between 2 PM and 5 PM. Instead of paying for social ads or complex loyalty apps, a clean digital coffee voucher sent to your WhatsApp broadcast list or nearby offices brings regulars back the same afternoon.</p>
+                </div>
+                <div class="blog-article-body">
+                  <div class="blog-solution-box">
+                    <h4>How to set it up in DisTok (under 60 seconds)</h4>
+                    <ol class="blog-steps">
+                      <li><strong>Pick a discount template:</strong> Choose <em>35% Off Coffee</em> or <em>Buy 1 Get 1</em>, add your cafe name, and upload your logo for instant brand recognition.</li>
+                      <li><strong>Create healthy urgency:</strong> Tap <em>+7 Days</em> so guests have a clear reason to drop by this week rather than forgetting the offer.</li>
+                      <li><strong>Share crisp PNG artwork:</strong> Switch to <em>Digital Card</em> and tap <em>Share Digital Voucher</em> to send a sharp, mobile-ready <code>1200×700 px</code> voucher directly to WhatsApp or Instagram Stories.</li>
+                    </ol>
+                  </div>
+                  <div class="blog-article-footer">
+                    <p class="blog-takeaway"><strong>Pro tip:</strong> Send your afternoon voucher around 1:30 PM on Tuesdays and Thursdays—just before the post-lunch coffee slump.</p>
+                    <button type="button" class="blog-try-btn" data-blog-setup="whatsapp-afternoon">
+                      <span>Try This Setup in DisTok</span>
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Blog 2 -->
+            <article id="blog-events" class="blog-article" data-blog-panel="events" hidden>
+              <div class="blog-article-media">
+                <img src="assets/blog/event-tokens-24.svg" alt="A4 printable sheet with 24 numbered drink tokens and hairline cut guides" width="800" height="450">
+              </div>
+              <div class="blog-article-inner">
+                <div class="blog-article-header">
+                  <span class="blog-article-badge">Event &amp; Pop-Up Printing · 2 min read</span>
+                  <h3>How to Print 24-Per-Sheet Drink Tokens for Events &amp; Pop-Ups (A4 &amp; US Letter)</h3>
+                  <p class="blog-article-intro">Running a mobile espresso cart, wedding coffee bar, or corporate catering gig? Pre-paid drink tokens keep queues moving fast and make event billing effortless—without waiting days for a print shop to lay out your tickets.</p>
+                </div>
+                <div class="blog-article-body">
+                  <div class="blog-solution-box">
+                    <h4>How to print event drink tokens with DisTok</h4>
+                    <ol class="blog-steps">
+                      <li><strong>Load the Drink Token preset:</strong> Select <em>Drink Token</em>, type the event or cafe name, and pick <em>Custom Brand</em> colors to match your client’s palette.</li>
+                      <li><strong>Set your sheet density:</strong> Open <em>Design, Numbering &amp; Print</em>, select <em>A4</em> or <em>US Letter</em>, choose <em>24 per sheet (3×8)</em>, and set the number of pages (e.g., 2 pages = 48 numbered tokens).</li>
+                      <li><strong>Export print-ready PDF:</strong> Tap <em>Download Print PDF</em> for a crisp vector sheet with hairline cut guides so you can trim clean stacks on 250–300 gsm cardstock.</li>
+                    </ol>
+                  </div>
+                  <div class="blog-article-footer">
+                    <p class="blog-takeaway"><strong>Pro tip:</strong> Keep <em>Cut guides</em> enabled and print at <em>Actual Size (100%)</em> so every token slices cleanly along the outer crop marks.</p>
+                    <button type="button" class="blog-try-btn" data-blog-setup="event-tokens-24">
+                      <span>Try This Setup in DisTok</span>
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- Blog 3 -->
+            <article id="blog-numbering" class="blog-article" data-blog-panel="numbering" hidden>
+              <div class="blog-article-media">
+                <img src="assets/blog/numbered-tracking.svg" alt="Barista register checklist verifying numbered coffee vouchers from #CAF-001 to #CAF-004" width="800" height="450">
+              </div>
+              <div class="blog-article-inner">
+                <div class="blog-article-header">
+                  <span class="blog-article-badge">Redemption Tracking · 2 min read</span>
+                  <h3>Stop Duplicate Redemptions with Numbered Vouchers (No POS Needed)</h3>
+                  <p class="blog-article-intro">Unnumbered discount cards are easy to screenshot, forward, or reuse twice—costing small cafes real margin. With sequential voucher codes, any barista can verify a single-use coupon in two seconds with zero extra software.</p>
+                </div>
+                <div class="blog-article-body">
+                  <div class="blog-solution-box">
+                    <h4>How to track single-use vouchers in DisTok</h4>
+                    <ol class="blog-steps">
+                      <li><strong>Turn on Voucher Numbering:</strong> Open <em>Design, Numbering &amp; Print</em> and set a campaign prefix like <code>MAY-</code> or <code>CAF-</code> so every batch stays organized.</li>
+                      <li><strong>Enable Auto-Advance:</strong> Keep <em>Auto-advance number after export</em> checked—DisTok automatically increments from <code>#CAF-001</code> to <code>#CAF-048</code> across every PNG share or PDF batch.</li>
+                      <li><strong>Cross off at the register:</strong> Keep a simple numbered checklist beside the espresso machine and cross off each code as guests redeem their free latte or discount.</li>
+                    </ol>
+                  </div>
+                  <div class="blog-article-footer">
+                    <p class="blog-takeaway"><strong>Pro tip:</strong> Use a fresh 3-letter prefix for each promo—like <code>VIP-</code> for regulars or <code>OFC-</code> for nearby offices—to see which campaign brings the most orders.</p>
+                    <button type="button" class="blog-try-btn" data-blog-setup="numbered-tracking">
+                      <span>Try This Setup in DisTok</span>
+                      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
 
       <!-- Quick Printing Tips -->
@@ -668,6 +828,12 @@
         <span>Discounts, Tokens &amp; Vouchers – Made Simple. · Saved on this device</span>
       </div>
       <div class="footer-controls">
+        <button type="button" id="btn-feedback" class="footer-pill-btn footer-pill-feedback" data-tooltip="Share ideas or report an issue to help improve DisTok.">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+          </svg>
+          <span>Feedback</span>
+        </button>
         <button type="button" id="btn-backup-export" class="footer-pill-btn" data-tooltip="Save your details and numbering as a backup file.">
           <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>

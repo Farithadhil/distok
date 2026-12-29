@@ -63,7 +63,6 @@
     dom.miniSheetPaper = document.getElementById('mini-sheet-paper');
     dom.miniSheetGrid = document.getElementById('mini-sheet-grid');
     dom.previewSpecSummary = document.getElementById('preview-spec-summary');
-    dom.drawerSummaryHint = document.getElementById('drawer-summary-hint');
     dom.pdfBtnSubtext = document.getElementById('pdf-btn-subtext');
     dom.pagesTotalHint = document.getElementById('pages-total-hint');
 
@@ -418,7 +417,9 @@
     const serialRange = state.showSerial ? ` · ${currentSerial}–${lastSerial}` : '';
 
     dom.previewSpecSummary.textContent = `${paper.label} · ${grid.shortLabel} · ${pageCount} ${pageWord}${serialRange} · ${theme.canvasWidth} × ${theme.canvasHeight} px PNG`;
-    dom.drawerSummaryHint.textContent = `${theme.name} · ${paper.label}`;
+    if (dom.drawerSummaryHint) {
+      dom.drawerSummaryHint.textContent = `${theme.name} · ${paper.label}`;
+    }
     dom.pdfBtnSubtext.textContent = `${paper.label} · ${pageCount} ${pageWord} (${totalCount} vouchers)`;
     if (dom.pagesTotalHint) {
       dom.pagesTotalHint.textContent = `${totalCount} vouchers total`;
@@ -1439,6 +1440,158 @@
     if (dom.mnavPdf) {
       dom.mnavPdf.addEventListener('click', handleDownloadPrintPdf);
     }
+
+    // Interactive 3-Blog Popup Modal (smooth ease-in + "Try This Setup" studio launcher)
+    const blogModal = document.getElementById('blog-modal');
+    const blogCards = document.querySelectorAll('[data-blog-target]');
+    const blogPanels = document.querySelectorAll('[data-blog-panel]');
+    const blogCloseControls = document.querySelectorAll('[data-blog-close]');
+    let lastFocusedBlogTrigger = null;
+    let blogCloseTimer = null;
+
+    const closeBlogModal = () => {
+      if (!blogModal || blogModal.hidden) return;
+      blogModal.classList.remove('is-open');
+      document.body.classList.remove('has-modal-open');
+      clearTimeout(blogCloseTimer);
+      blogCloseTimer = setTimeout(() => {
+        blogModal.hidden = true;
+        if (lastFocusedBlogTrigger && typeof lastFocusedBlogTrigger.focus === 'function') {
+          lastFocusedBlogTrigger.focus({ preventScroll: true });
+        }
+      }, 240);
+    };
+
+    const openBlogModal = (targetKey, triggerEl = null) => {
+      if (!blogModal || !blogPanels.length) return;
+      clearTimeout(blogCloseTimer);
+      lastFocusedBlogTrigger = triggerEl || document.activeElement;
+
+      blogPanels.forEach((panel) => {
+        const isMatch = panel.dataset.blogPanel === targetKey;
+        panel.hidden = !isMatch;
+      });
+
+      const scrollArea = blogModal.querySelector('.blog-modal-scroll');
+      if (scrollArea) scrollArea.scrollTop = 0;
+
+      blogModal.hidden = false;
+      document.body.classList.add('has-modal-open');
+      // Force reflow so the ease-in transition runs smoothly
+      void blogModal.offsetWidth;
+      requestAnimationFrame(() => {
+        blogModal.classList.add('is-open');
+        const closeBtn = blogModal.querySelector('.blog-modal-close');
+        if (closeBtn) closeBtn.focus({ preventScroll: true });
+      });
+    };
+
+    if (blogCards.length && blogModal) {
+      blogCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          openBlogModal(card.dataset.blogTarget, card);
+        });
+      });
+
+      blogCloseControls.forEach((el) => {
+        el.addEventListener('click', closeBlogModal);
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !blogModal.hidden) {
+          closeBlogModal();
+        }
+      });
+
+      // Open specific blog modal if linked directly via hash
+      const hashMap = {
+        '#blog-whatsapp': 'whatsapp',
+        '#blog-events': 'events',
+        '#blog-numbering': 'numbering'
+      };
+      if (hashMap[window.location.hash]) {
+        openBlogModal(hashMap[window.location.hash], null);
+      }
+    }
+
+    // Feedback button — opens email compose directly (with Gmail fallback toast; address hidden from UI/HTML)
+    const feedbackBtn = document.getElementById('btn-feedback');
+    if (feedbackBtn) {
+      feedbackBtn.addEventListener('click', () => {
+        const recipient = atob('ZmFyaXRoYWRoaWxAZ21haWwuY29t');
+        const subject = 'DisTok Feedback — How we can improve';
+        const body = 'Hi DisTok team,\n\nHere is my feedback / suggestion:\n\n';
+        const mailHref = `mailto:${recipient}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        const gmailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(recipient)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+        // Trigger default email app directly
+        window.location.href = mailHref;
+
+        // Provide an instant Gmail compose option in case no desktop mail app is set up
+        showToast('Opening email compose…', {
+          durationMs: 7000,
+          actionLabel: 'Compose in Gmail ↗',
+          actionHref: gmailHref
+        });
+
+        trackEvent('feedback_clicked');
+      });
+    }
+
+    document.querySelectorAll('[data-blog-setup]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const setupId = btn.dataset.blogSetup;
+        const findPreset = (id) => ACTIVE_PRESET.quickPresets.find((p) => p.id === id);
+
+        closeBlogModal();
+
+        if (setupId === 'whatsapp-afternoon') {
+          const preset = findPreset('discount-35');
+          updateState(
+            {
+              ...(preset ? preset.fields : {}),
+              activeQuickPreset: preset ? preset.id : '',
+              validDate: getDatePlusDays(7),
+              noExpiry: false,
+              activeDateShortcut: '7'
+            },
+            { syncInputs: true }
+          );
+          setPreviewMode('digital');
+          showToast('Loaded 7-day WhatsApp voucher setup.');
+        } else if (setupId === 'event-tokens-24') {
+          const preset = findPreset('counter-token');
+          updateState(
+            {
+              ...(preset ? preset.fields : {}),
+              activeQuickPreset: preset ? preset.id : '',
+              gridPresetId: 'tokens-24up',
+              pageCount: 2,
+              cutLines: true
+            },
+            { syncInputs: true }
+          );
+          setPreviewMode('sheet');
+          showToast('Loaded 24-per-sheet event token setup (2 pages · 48 cards).');
+        } else if (setupId === 'numbered-tracking') {
+          const preset = findPreset('free-latte');
+          updateState(
+            {
+              ...(preset ? preset.fields : {}),
+              activeQuickPreset: preset ? preset.id : '',
+              showSerial: true,
+              autoIncrement: true
+            },
+            { syncInputs: true }
+          );
+          setPreviewMode('sheet');
+          showToast('Enabled sequential numbering with auto-advance.');
+        }
+
+        const workspaceEl = document.getElementById('workspace');
+        if (workspaceEl) workspaceEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
 
     // Footer Backup / Restore / Reset
     dom.btnBackupExport.addEventListener('click', () => {

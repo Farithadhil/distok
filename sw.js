@@ -1,14 +1,17 @@
-const CACHE_NAME = 'distok-v4-shell';
+const CACHE_NAME = 'distok-v14-shell';
 const CORE_ASSETS = [
   './',
   './index.html',
-  './css/style.css?v=4',
+  './css/style.css?v=13',
   './css/print.css?v=4',
   './js/presets/cafe.js?v=4',
   './js/storage.js?v=4',
   './js/renderer-canvas.js?v=4',
   './js/renderer-pdf.js?v=4',
-  './js/app.js?v=4',
+  './js/app.js?v=12',
+  './assets/blog/whatsapp-vouchers.svg',
+  './assets/blog/event-tokens-24.svg',
+  './assets/blog/numbered-tracking.svg',
   './manifest.json'
 ];
 
